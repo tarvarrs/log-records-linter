@@ -1,0 +1,10 @@
+linters-settings:
+  custom:
+    loglint:
+      type: "module"
+      description: "Проверка лог-записей на стандарты"
+
+linters:
+  disable-all: true
+  enable:
+    - loglint
